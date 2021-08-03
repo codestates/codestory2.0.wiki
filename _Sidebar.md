@@ -3,7 +3,7 @@
     * [Worklog](https://github.com/codestates/im29project05/wiki/Worklog-💯)
     * [Team Rule](https://github.com/codestates/im29project05/wiki/Team-Rules-👍)
 * 기획
-    * [Requirements](https://github.com/codestates/im29project05/wiki/Requirements)
+    * [Requirements](https://github.com/codestates/im29project05/wiki/Requirements-👍)
     * [DB schema](https://github.com/codestates/im29project05/wiki/DB-schema)
     * [UI Design](https://github.com/codestates/im29project05/wiki/UI-Design)
     * [Wireframe](https://github.com/codestates/im29project05/wiki/Wireframe)
