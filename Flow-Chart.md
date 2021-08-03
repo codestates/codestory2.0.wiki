@@ -3,7 +3,7 @@
 
 
 ### Client Workflow
-![Client](https://user-images.githubusercontent.com/81741466/127422992-0fe677ed-c02d-4a50-b516-bde95a8ce94a.png)
+![Client](https://user-images.githubusercontent.com/81741466/127959494-2d28f19e-9db0-491c-ba28-1f05c4f799fb.png)
 
 <br>
 
@@ -12,5 +12,3 @@
 
 <br>
 
-### 초기 Client Workflow
-![초기 Client](https://raw.githubusercontent.com/seoyong-lee/images/c3223de1d05b17750331b686b0e3d65a59094c9f/project_wireframe.png)
