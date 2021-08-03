@@ -1,4 +1,4 @@
-* [홈](https://github.com/codestates/im29project05/wiki/Home-%F0%9F%92%AF)
+* [홈](https://github.com/codestates/im29project05/wiki)
 * 팀
     * [Worklog](https://github.com/codestates/im29project05/wiki/Worklog-💯)
     * [Team Rule](https://github.com/codestates/im29project05/wiki/Team-Rules-👍)
