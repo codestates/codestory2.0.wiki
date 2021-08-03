@@ -1,0 +1,138 @@
+## Team Rule
+---
+
+<br/>
+
+### 코드 작업 시간 9:00 ~ 18:00
+
+- 이후 시간은 Optional
+- 점심 : 12:00 ~ 13:00
+- 저녁 : 퇴근 이후 1시간
+- 코드리뷰와 master Merge 는 18: 00 상의 후 결정
+- 회의는 기본적으로 모든 사람의 의견이 필요할때 요청할 수 있다.
+- merge는 모든 팀원이 자리에 없다면 진행하지 않는다.
+
+<br/>
+
+### **PR 형식**
+
+예시) <br />
+```
+[Client]/#88/ edit: readme
+```
+- Client인지 Server인지 표기한다.
+- 숫자는 Client와 Server를 통합한 숫자로 정한다.
+- 숫자 뒤에는 어떤 작업을 했는지 동사로 명시하고 뒤에 대표적인 작업내용을 표기한다.
+- 본문에 pr 에 담겨있는 상세한 변경사항을 기재한다.
+
+<br />
+
+### Commit 규칙
+
+예시) <br />
+```
+Add Login component 
+
+로그인 컴포넌트 구성
+CSS 구성
+```
+
+- 제목은 영어 본문은 한글
+- 제목과 본문을 한 줄 띄워 분리하기
+- 제목은 영문 기준 50자 이내로 
+- 제목 첫글자를 대문자로
+- 제목 끝에 `.` 금지
+- 제목은 `명령조`로 동사로 적고 제목과 본문에 : 쓰지 않기 <br>
+- 본문은 `어떻게`보다 `무엇을`, `왜`에 맞춰 작성하기 <br>
+
+참고예시)
+```
+Fix authentication method
+
+* CABVerification.java: 15번째 줄 인증 메소드의 인자를 현 정책에 맞게 고쳤다.
+* JSONFormat.java: 이 커밋은 이 파일에 적절한 로깅 메소드를 추가한다.
+* MainView.java: 약간의 리팩토링.
+```
+
+<br/>
+
+### **Issue 형식**
+
+- [title] / body
+- Issue Card
+
+```
+### ISSUE
+- Group:  클라이언트, 서버
+- Type:  버그수정, 기능추가, 기능보완, 기능 삭제, 리팩토링
+- Detail: 로그인 화면 구현
+
+### TODO
+1. [ ] Job1
+2. [ ] Job2
+3. [ ] Job3
+
+### Estimated time
+> Pick one
+### `0.5h`
+### `1h`
+### `1.5h`
+### `2h`
+### `2.5h`
+### `3h`
+```
+
+<br/>
+
+### **branch 이름 형식 -**
+
+ex) feature_login
+- 브랜치 명은 snake_case 로 작성 
+- feature을 앞에 뒤에는 구별하는 단어로 작성
+
+<br/>
+
+### **변수 이름 - Camel-case**
+
+- clientLogin
+
+<br/>
+
+### **파일 & 생성자 이름 - Pascal-case**
+
+- ClientSide
+
+<br/>
+
+### **node & npm 버전 통일 -**
+
+- Node v15.14.0
+- NPM v7.20.0
+
+<br/>
+
+### **lint -**
+
+- recommended
+```
+{	
+	 "rules": {
+      "semi": ["error", "always"],
+      "quotes": ["warn", "single"],
+      "indent": ["error", 2]
+   }
+}
+```
+
+<br />
+
+### **통일할 문법**
+
+- 변수 할당 앞뒤에는 공백을 넣는다.
+- 함수의 parameter가 여러 개일 때 콤마 뒤에 공백을 넣는다.
+- 중괄호 안에는 양옆에 공백을 넣는다.
+- 화살표 함수에서 parameter와 block 범위의 중괄호 {} 사이에 공백을 넣는다.
+- if-else 문에서 else는 if 의 닫는 중괄호 라인에 적는다.
+- try-catch 문에서 catch는 try 의 닫는 중괄호 다음 라인에 적는다.
+- 컴포넌트 안의 함수는 되도록 실행 순서대로 위치한다.
+- 공통으로 사용하는 중요도가 높은 state를 위에 위치한다.
