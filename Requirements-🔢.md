@@ -30,7 +30,5 @@ _하기 내용은 본 프로젝트의 최소 기능으로써 Demo Day 까지는 
 ## Nightmare
 
 ### Features
-* CSS 게임 구현
 * JavaScript 게임 구현
-* 모바일 반응형 페이지 구현
 * 내 결과 내보내기 (자랑하기)
