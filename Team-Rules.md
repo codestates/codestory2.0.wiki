@@ -18,12 +18,15 @@
 
 예시) <br />
 ```
-[Client]/#88/ edit: readme
+#88 / [Client] / Edit readme (& 여러작업을 했을때)
 ```
 - Client인지 Server인지 표기한다.
 - 숫자는 Client와 Server를 통합한 숫자로 정한다.
 - 숫자 뒤에는 어떤 작업을 했는지 동사로 명시하고 뒤에 대표적인 작업내용을 표기한다.
 - 본문에 pr 에 담겨있는 상세한 변경사항을 기재한다.
+- pr은 작업단위로 한다.
+- 한번에 너무 많은 작업을 넣지않는다.
+- 피치 못할 사정에는 & 뒤에 작업을 표기한다.
 
 <br />
 
@@ -86,28 +89,37 @@ Fix authentication method
 
 ### **branch 이름 형식 -**
 
-ex) feature_login
+ex) feat_login
 - 브랜치 명은 snake_case 로 작성 
-- feature을 앞에 뒤에는 구별하는 단어로 작성
+- feat을 앞에 뒤에는 구별하는 단어로 작성
 
 <br/>
 
-### **변수 이름 - Camel-case**
+### **변수 이름 - camelCase**
 
 - clientLogin
 
 <br/>
 
-### **파일 & 생성자 이름 - Pascal-case**
+### **파일 & 생성자 이름 - PascalCase**
 
-- ClientSide
+Client
+- ClientSide - 컴포넌트만 PascalCase
+- 컴포넌트 제외는 camelCase
+
+Server
+- server-side - 폴더명과 파일명 모두 kebab-case
+
 
 <br/>
 
 ### **node & npm 버전 통일 -**
 
 - Node v15.14.0
-- NPM v7.20.0
+- NPM v7.20.3 (최신버전)
+```
+nvm install-latest-npm
+```
 
 <br/>
 
@@ -115,14 +127,16 @@ ex) feature_login
 
 - recommended
 ```
-{	
-	 "rules": {
+{  
+   "rules": {
       "semi": ["error", "always"],
-      "quotes": ["warn", "single"],
-      "indent": ["error", 2]
+      "quotes": ["error", "single"],
+      "indent": ["error", 2],
+      "react/prop-types": "off"
    }
 }
 ```
+props는 lint 관리하에 두지 않는다.
 
 <br />
 
