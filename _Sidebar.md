@@ -1,7 +1,7 @@
-* [홈](https://github.com/codestates/im29project05/wiki)
+* [홈](https://github.com/codestates/im29project05/wiki/Home-%F0%9F%92%AF)
 * 팀
-    * [Worklog](https://github.com/codestates/im29project05/wiki/Worklog)
-    * [Team Rule](https://github.com/codestates/im29project05/wiki/Team-Rules)
+    * [Worklog](https://github.com/codestates/im29project05/wiki/Worklog-💯)
+    * [Team Rule](https://github.com/codestates/im29project05/wiki/Team-Rules-👍)
 * 기획
     * [Requirements](https://github.com/codestates/im29project05/wiki/Requirements)
     * [DB schema](https://github.com/codestates/im29project05/wiki/DB-schema)
