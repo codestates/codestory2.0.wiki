@@ -10,7 +10,7 @@
 ![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_3.png)
 
 ### 내비게이션 상세
-![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_7.png)
+![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_nav.png)
 
 ### 로그인
 ![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_login.png)
