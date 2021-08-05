@@ -19,6 +19,6 @@
 ![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_5.png)
 
 ### 게임 페이지(모바일)
-![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_6.png){: height="900"}
+![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_6.png){: width="100%" height="100%"}
 
 
