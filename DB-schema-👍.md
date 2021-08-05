@@ -1,3 +1,3 @@
 # DB schema
 
-![CodeStory-schema](https://user-images.githubusercontent.com/55874843/127964927-92fdbf76-8d2a-4714-aa48-cca42968bec4.png)
+![CodeStory-schema](https://user-images.githubusercontent.com/55874843/128318005-3b50ee69-f40d-4662-9b19-5eb5b8c0564e.png)
