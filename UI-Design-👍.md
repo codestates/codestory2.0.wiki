@@ -13,7 +13,7 @@
 ![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_7.png)
 
 ### 로그인
-![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_4.png)
+![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_login.png)
 
 ### 게임 페이지
 ![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_gamepage.png)
