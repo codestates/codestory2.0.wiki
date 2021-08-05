@@ -16,7 +16,7 @@
 ![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_4.png)
 
 ### 게임 페이지
-![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_5.png)
+![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_gamepage.png)
 
 ### 게임 페이지 상세 버튼
 ![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_game.png)
