@@ -6,9 +6,6 @@
 ### 내비게이션
 ![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_nav.png)
 
-### 로그인
-![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_login.png)
-
 ### 게임 페이지
 ![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_gamepage2.png)
 
