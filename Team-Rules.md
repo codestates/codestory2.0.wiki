@@ -101,6 +101,24 @@ ex) feat_login
 
 <br/>
 
+### **CSS 변수규칙
+- background(모달일때) - container(display flex) - wrapper - box
+- 자주 쓰는 설정들은 변수로 지정해서 사용
+- button - btn
+- 글자 - word
+- image - img
+- id는 사용하지 않고 classname 만 사용
+- css 속성 배치
+  1. flex 관련, 위치
+  2. width, height 크기
+  3. border 관련
+  4. margin, padding
+  5. background-color
+  6. font
+  7. 기타
+
+<br/>
+
 ### **파일 & 생성자 이름 - PascalCase**
 
 Client
