@@ -101,7 +101,7 @@ ex) feat_login
 
 <br/>
 
-### **CSS 변수규칙
+### **CSS 변수규칙**
 - background(모달일때) - container(display flex) - wrapper - box
 - 자주 쓰는 설정들은 변수로 지정해서 사용
 - button - btn
