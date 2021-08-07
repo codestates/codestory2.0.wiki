@@ -108,14 +108,14 @@ ex) feat_login
 - 글자 - word
 - image - img
 - id는 사용하지 않고 classname 만 사용
-- css 속성 배치
-  1 flex 관련, 위치
-  2 width, height 크기
-  3 border 관련
-  4 margin, padding
-  5 background-color
-  6 font
-  7 기타
+- css 속성 배치<br>
+  1  flex 관련, 위치<br>
+  2  width, height 크기<br>
+  3  border 관련<br>
+  4  margin, padding<br>
+  5  background-color<br>
+  6  font<br>
+  7  기타<br>
 
 <br/>
 
