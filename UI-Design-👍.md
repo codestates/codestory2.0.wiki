@@ -1,7 +1,7 @@
 # UI Design
 
 ### 랜딩페이지
-![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_landing2.png)
+![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_landing3.png)
 
 ### 내비게이션
 ![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_nav.png)
