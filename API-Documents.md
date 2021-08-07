@@ -11,7 +11,7 @@
 ### Endpoint
 
 ```markdown
-https://api.codestory.academy/user
+/api/user
 ```
 <br />
 
@@ -63,7 +63,7 @@ ststus 500 Server Error
 ### Endpoint
 
 ```markdown
-https://api.codestory.academy/signin
+/api/signin
 ```
 <br />
 
@@ -120,7 +120,7 @@ status 500 Server Error
 ### Endpoint
 
 ```markdown
-https://api.codestory.academy/signout
+/api/signout
 ```
 <br />
 
@@ -173,7 +173,7 @@ status 500 Server Error
 ### Endpoint
 
 ```markdown
-https://api.codestory.academy/user
+/api/user
 ```
 <br />
 
@@ -225,7 +225,7 @@ ststus 500 Server Error
 ### Endpoint
 
 ```markdown
-https://api.codestory.academy/user/image
+/api/image
 ```
 <br />
 
@@ -279,7 +279,7 @@ ststus 500 Server Error
 ### Endpoint
 
 ```markdown
-https://api.codestory.academy/user
+/api/user
 ```
 <br />
 
@@ -335,7 +335,7 @@ ststus 500 Server Error
 ### Endpoint
 
 ```markdown
-https://api.codestory.academy/user
+/api/user
 ```
 <br />
 
@@ -393,7 +393,7 @@ ststus 500 Server Error
 ### Endpoint
 
 ```markdown
-https://api.codestory.academy/ranking
+/api/ranking
 ```
 <br />
 
@@ -463,7 +463,7 @@ ststus 500 Server Error
 ### Endpoint
 
 ```markdown
-https://api.codestory.academy/follower
+/api/follower
 ```
 <br />
 
@@ -521,7 +521,7 @@ ststus 500 Server Error
 ### Endpoint
 
 ```markdown
-https://api.codestory.academy/follower
+/api/follower
 ```
 <br />
 
@@ -579,7 +579,7 @@ ststus 500 Server Error
 ### Endpoint
 
 ```markdown
-https://api.codestory.academy/follower
+/api/follower
 ```
 <br />
 
@@ -638,12 +638,12 @@ ststus 500 Server Error
 ---
 <br />
 
-## Patch : Coin_update
+## Patch : Score_update
 
 ### Endpoint
 
 ```markdown
-https://api.codestory.academy/game/coin
+/api/game/score
 ```
 <br />
 
@@ -661,7 +661,7 @@ Body
 
 ```json
 { 
-  "newCoin" :  1060 // 클라이언트에서 계산한 값을 update & state 갱신
+  "newScore" :  1060 // 클라이언트에서 계산한 값을 update & state 갱신
 }
 ```
 <br />
