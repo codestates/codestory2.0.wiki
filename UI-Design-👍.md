@@ -6,7 +6,7 @@
 ### 랜딩 페이지
 ![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_landing.png)
 
-### 내비게이션 상세
+### 내비게이션
 ![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_nav.png)
 
 ### 로그인
@@ -14,9 +14,6 @@
 
 ### 게임 페이지
 ![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_gamepage.png)
-
-### 게임 페이지 상세 버튼
-![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_game.png)
 
 ### 게임 페이지(모바일)
 <img src="https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2_mobile.png" height="700px">
