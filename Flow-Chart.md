@@ -4,7 +4,7 @@
 
 ### Client Workflow
 
-![Client](https://user-images.githubusercontent.com/81741466/128591312-f828a618-2646-4f58-82e6-fa0e07966afb.png)
+![Client](https://user-images.githubusercontent.com/81741466/128797922-456228e2-2fc7-497f-a68b-21c98170eeb6.png)
 <br>
 
 ### Server Workflow
