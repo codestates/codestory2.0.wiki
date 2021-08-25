@@ -9,7 +9,7 @@
 
 - [ruleBased848](https://github.com/ruleBased848/)
 - Position: Back-End
-- Stack: EC2, load-balancer, codeBuild, codePipeline, parameter store, express, sequelize, mysql
+- Stack: HTML, CSS, JavaScript, Next.js, sequelize, mysql
 - Contributions
   * 서버 배포 자동화
   * EC2 instance 생성
