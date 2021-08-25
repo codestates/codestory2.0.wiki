@@ -85,7 +85,7 @@ status 200 OK
 ```json
 {
    "headers": {
-      "AccessToken": "adfoekjaodfj1213"
+      "accessToken": "adfoekjaodfj1213"
    },
    "data": {
       "message": "ok"
@@ -127,7 +127,7 @@ Headers
 
 ```json
 { 
-  "AccessToken": "asdfkjivkdj1213ljf"
+  "accessToken": "asdfkjivkdj1213ljf"
 }
 ```
 <br />
@@ -139,7 +139,7 @@ status 200 OK
 ```json
 {
    "headers": {
-      "AccessToken": "InvalidToken"
+      "accessToken": "InvalidToken"
    },
    "data": {
       "message": "ok"
@@ -182,7 +182,7 @@ Headers
 
 ```json
 { 
-  "AccessToken":  "asdfkjivkdj1213ljf"
+  "accessToken":  "asdfkjivkdj1213ljf"
 }
 ```
 
@@ -236,7 +236,7 @@ Headers
 
 ```json
 { 
-  "AccessToken":  "asdfkjivkdj1213ljf"
+  "accessToken":  "asdfkjivkdj1213ljf"
 }
 ```
 <br />
@@ -293,7 +293,7 @@ Headers
 
 ```json
 { 
-  "AccessToken":  "asdfkjivkdj1213ljf"
+  "accessToken":  "asdfkjivkdj1213ljf"
 }
 ```
 
@@ -413,7 +413,7 @@ Headers
 
 ```json
 { 
-  "AccessToken":  "asdfkjivkdj1213ljf"
+  "accessToken":  "asdfkjivkdj1213ljf"
 }
 ```
 
@@ -471,7 +471,7 @@ Headers
 
 ```json
 { 
-  "AccessToken":  "asdfkjivkdj1213ljf"
+  "accessToken":  "asdfkjivkdj1213ljf"
 }
 ```
 
@@ -529,7 +529,7 @@ Headers
 
 ```json
 { 
-  "AccessToken": "asdfkjivkdj1213ljf"
+  "accessToken": "asdfkjivkdj1213ljf"
 }
 ```
 <br />
@@ -593,7 +593,7 @@ Headers
 
 ```json
 { 
-  "AccessToken":  "asdfkjivkdj1213ljf"
+  "accessToken":  "asdfkjivkdj1213ljf"
 }
 ```
 
