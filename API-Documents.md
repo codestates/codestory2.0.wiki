@@ -6,7 +6,7 @@
 
 <br />
 
-## Post : Sign up
+## Post: Sign up
 
 ### Endpoint
 
@@ -72,7 +72,7 @@ Body parameter
 
 ```json
 { 
-  "username": "kimcoding",
+  "userId": "kimcoding",
   "password": "1234",		
 }
 ```
@@ -114,7 +114,7 @@ status 500 Server Error
 <br />
 
 
-## Get : Signout
+## Get: Signout
 
 ### Endpoint
 
@@ -167,7 +167,7 @@ status 500 Server Error
 ---
 <br />
 
-## post : Image_upload 
+## post: Image_upload 
 
 ### Endpoint
 
@@ -182,7 +182,7 @@ Headers
 
 ```json
 { 
-  "AccessToken" :  "asdfkjivkdj1213ljf"
+  "AccessToken":  "asdfkjivkdj1213ljf"
 }
 ```
 
@@ -208,7 +208,7 @@ status 400 Bad Request
 
 ```json
 {  
-  "message" : "InvalidToken" 
+  "message": "InvalidToken" 
 }
 ```
 
@@ -216,12 +216,12 @@ ststus 500 Server Error
 
 ```json
 {  
-  "message" : "Sorry Can't process your request"  
+  "message": "Sorry Can't process your request"  
 }
 ```
 <br />
 
-## Get : Userinfo
+## Get: Userinfo
 
 ### Endpoint
 
@@ -236,7 +236,7 @@ Headers
 
 ```json
 { 
-  "AccessToken" :  "asdfkjivkdj1213ljf"
+  "AccessToken":  "asdfkjivkdj1213ljf"
 }
 ```
 <br />
@@ -247,14 +247,14 @@ status 200 OK
 
 ```json
 {  
-  "username" : "kimcoding",
-    "photoUrl" : "http://sajfks.com",
-    "coin" : 1000,
-    "score" : 1000,
-    "intro" : "잘 부탁드립니다.",
-    "ranking" : 1,
-    "follower" : 3,
-    "following" : 2
+  "userId": "kimcoding",
+  "photoUrl": "http://sajfks.com",
+  "coin": 1000,
+  "score": 1000,
+  "intro": "잘 부탁드립니다.",
+  "ranking": 1,
+  "follower": 3,
+  "following": 2
 }
 ```
 
@@ -262,7 +262,7 @@ status 400 Bad Request
 
 ```json
 {  
-  "message" : "InvalidToken" 
+  "message": "InvalidToken" 
 }
 ```
 
@@ -270,7 +270,7 @@ ststus 500 Server Error
 
 ```json
 {  
-  "message" : "Sorry Can't process your request"  
+  "message": "Sorry Can't process your request"  
 }
 ```
 <br />
@@ -278,7 +278,7 @@ ststus 500 Server Error
 ---
 <br />
 
-## Patch : User Word
+## Patch: User Word
 
 ### Endpoint
 
@@ -293,7 +293,7 @@ Headers
 
 ```json
 { 
-  "AccessToken" :  "asdfkjivkdj1213ljf"
+  "AccessToken":  "asdfkjivkdj1213ljf"
 }
 ```
 
@@ -301,9 +301,9 @@ body
 
 ```json
 { 
-  "data" : {
-    "type" : "word",
-    "word" : "안녕하세요 잘 부탁드립니다."
+  "data": {
+    "type": "word",
+    "word": "안녕하세요 잘 부탁드립니다."
   }
 }
 ```
@@ -315,7 +315,7 @@ status 200 OK
 
 ```json
 {  
-  "message" : "ok"  
+  "message": "ok"  
 }
 ```
 
@@ -323,7 +323,7 @@ status 400 Bad Request
 
 ```json
 {  
-  "message" : "InvalidToken" 
+  "message": "InvalidToken" 
 }
 ```
 
@@ -331,7 +331,7 @@ ststus 500 Server Error
 
 ```json
 {  
-  "message" : "Sorry Can't process your request"  
+  "message": "Sorry Can't process your request"  
 }
 ```
 <br />
@@ -339,7 +339,7 @@ ststus 500 Server Error
 ---
 <br />
 
-## Get : Ranking
+## Get: Ranking
 
 ### Endpoint
 
@@ -354,24 +354,24 @@ status 200 OK
 
 ```json
 {
-   "data":[
+   "data": [
       {
-         "username":"kimcoding",
-         "photourl":"http://sajfks.com",
-         "score":1000,
-         "following":true
+         "userId": "kimcoding",
+         "photoUrl": "http://sajfks.com",
+         "score": 1000,
+         "following": true
       },
       {
-         "username":"parkhacker",
-         "photourl":"http://sajdfdfks.com",
-         "score":900,
-         "following":true
+         "userId": "parkhacker",
+         "photoUrl": "http://sajdfdfks.com",
+         "score": 900,
+         "following": true
       },
       {
-         "username":"Leecoder",
-         "photourl":"http://sajfkasdfs.com",
-         "score":600,
-         "following":false
+         "userId": "Leecoder",
+         "photoUrl": "http://sajfkasdfs.com",
+         "score": 600,
+         "following": false
       },
       "..."
    ]
@@ -382,7 +382,7 @@ status 400 Bad Request
 
 ```json
 {
-  "message" : "InvalidToken" 
+  "message": "InvalidToken" 
 }
 ```
 
@@ -390,7 +390,7 @@ ststus 500 Server Error
 
 ```json
 {  
-  "message" : "Sorry Can't process your request"  
+  "message": "Sorry Can't process your request"  
 }
 ```
 <br />
@@ -398,7 +398,7 @@ ststus 500 Server Error
 ---
 <br />
 
-## Post : Following
+## Post: Following
 
 ### Endpoint
 
@@ -413,7 +413,7 @@ Headers
 
 ```json
 { 
-  "AccessToken" :  "asdfkjivkdj1213ljf"
+  "AccessToken":  "asdfkjivkdj1213ljf"
 }
 ```
 
@@ -421,7 +421,7 @@ Body
 
 ```json
 { 
-  "username" :  "kimcoding"
+  "userId":  "kimcoding"
 }
 ```
 <br />
@@ -432,7 +432,7 @@ status 200 OK
 
 ```json
 { 
-  "result" : true
+  "result": true
 }						
 ```
 
@@ -440,7 +440,7 @@ status 400 Bad Request
 
 ```json
 {  
-  "message" : "InvalidToken" 
+  "message": "InvalidToken" 
 }
 ```
 
@@ -448,7 +448,7 @@ ststus 500 Server Error
 
 ```json
 {  
-  "message" : "Sorry Can't process your request"  
+  "message": "Sorry Can't process your request"  
 }
 ```
 <br />
@@ -456,7 +456,7 @@ ststus 500 Server Error
 ---
 <br />
 
-## Delete : Unfollowing
+## Delete: Unfollowing
 
 ### Endpoint
 
@@ -471,7 +471,7 @@ Headers
 
 ```json
 { 
-  "AccessToken" :  "asdfkjivkdj1213ljf"
+  "AccessToken":  "asdfkjivkdj1213ljf"
 }
 ```
 
@@ -479,7 +479,7 @@ Body
 
 ```json
 { 
-  "username" :  "kimcoding"
+  "userId":  "kimcoding"
 }
 ```
 <br />
@@ -490,7 +490,7 @@ status 200 OK
 
 ```json
 { 
-  "result" : "ok"
+  "result": "ok"
 }						
 ```
 
@@ -498,7 +498,7 @@ status 400 Bad Request
 
 ```json
 {  
-  "message" : "InvalidToken" 
+  "message": "InvalidToken" 
 }
 ```
 
@@ -506,7 +506,7 @@ ststus 500 Server Error
 
 ```json
 {  
-  "message" : "Sorry Can't process your request"  
+  "message": "Sorry Can't process your request"  
 }
 ```
 <br />
@@ -514,7 +514,7 @@ ststus 500 Server Error
 ---
 <br />
 
-## Get : Following_list
+## Get: Following_list
 
 ### Endpoint
 
@@ -529,7 +529,7 @@ Headers
 
 ```json
 { 
-  "AccessToken" :  "asdfkjivkdj1213ljf"
+  "AccessToken": "asdfkjivkdj1213ljf"
 }
 ```
 <br />
@@ -540,18 +540,18 @@ status 200 OK
 
 ```json
 {
-   "data":[
+   "data": [
       {
-         "username":"kimcoding",
-         "photourl":"http://sajfks.com"
+         "userId": "kimcoding",
+         "photoUrl":"http://sajfks.com"
       },
       {
-         "username":"parkhacker",
-         "photourl":"http://sajdfdfks.com"
+         "userId": "parkhacker",
+         "photoUrl": "http://sajdfdfks.com"
       },
       {
-         "username":"Leecoder",
-         "photourl":"http://sajfkasdfs.com"
+         "userId": "Leecoder",
+         "photoUrl": "http://sajfkasdfs.com"
       },
       "..."
    ]
@@ -562,7 +562,7 @@ status 400 Bad Request
 
 ```json
 {  
-  "message" : "InvalidToken" 
+  "message": "InvalidToken" 
 }
 ```
 
@@ -570,7 +570,7 @@ ststus 500 Server Error
 
 ```json
 {  
-  "message" : "Sorry Can't process your request"  
+  "message": "Sorry Can't process your request"  
 }
 ```
 <br />
@@ -578,7 +578,7 @@ ststus 500 Server Error
 ---
 <br />
 
-## Patch : Score_update
+## Patch: Score_update
 
 ### Endpoint
 
@@ -593,7 +593,7 @@ Headers
 
 ```json
 { 
-  "AccessToken" :  "asdfkjivkdj1213ljf"
+  "AccessToken":  "asdfkjivkdj1213ljf"
 }
 ```
 
@@ -601,10 +601,10 @@ Body
 
 ```json
 { 
-  "data" : {
-    "type" : "score",
-    "apiPassword" : "dadkdf",
-    "score" : 120
+  "data": {
+    "type": "score",
+    "apiPassword": "dadkdf",
+    "score": 120
   }
 }
 ```
@@ -616,7 +616,7 @@ status 200 OK
 
 ```json
 { 
-  "message" : "ok"
+  "message": "ok"
 }						
 ```
 
@@ -624,7 +624,7 @@ status 400 Bad Request
 
 ```json
 {  
-  "message" : "InvalidToken" 
+  "message": "InvalidToken" 
 }
 ```
 
@@ -632,7 +632,7 @@ ststus 500 Server Error
 
 ```json
 {  
-  "message" : "Sorry Can't process your request"  
+  "message": "Sorry Can't process your request"  
 }
 ```
 <br />
