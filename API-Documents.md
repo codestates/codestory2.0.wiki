@@ -303,8 +303,9 @@ body
 ```json
 { 
   "data" : {
-    "type" : "word"
+    "type" : "word",
     "word" : "안녕하세요 잘 부탁드립니다."
+  }
 }
 ```
 <br />
@@ -348,17 +349,6 @@ ststus 500 Server Error
 ```
 <br />
 
-### Request
-
-Headers
-
-```json
-{ 
-  "AccessToken" :  "asdfkjivkdj1213ljf"
-}
-```
-<br />
-
 ### Response
 
 status 200 OK 
@@ -369,19 +359,19 @@ status 200 OK
       {
          "username":"kimcoding",
          "photourl":"http://sajfks.com",
-         "coin":1000,
+         "score":1000,
          "following":true
       },
       {
          "username":"parkhacker",
          "photourl":"http://sajdfdfks.com",
-         "coin":900,
+         "score":900,
          "following":true
       },
       {
          "username":"Leecoder",
          "photourl":"http://sajfkasdfs.com",
-         "coin":600,
+         "score":600,
          "following":false
       },
       "..."
@@ -594,7 +584,7 @@ ststus 500 Server Error
 ### Endpoint
 
 ```markdown
-/api/game/score
+/api/user
 ```
 <br />
 
@@ -612,7 +602,11 @@ Body
 
 ```json
 { 
-  "newScore" :  1060 // 클라이언트에서 계산한 값을 update & state 갱신
+  "data" : {
+    "type" : "score",
+    "apiPassword" : "dadkdf",
+    "score" : 120
+  }
 }
 ```
 <br />
