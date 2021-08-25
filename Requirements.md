@@ -22,6 +22,8 @@ _하기 내용은 본 프로젝트의 최소 기능으로써 Demo Day 까지는 
 ## Advanced <br>
 
 ### Features
+* score 타이머 기능
+* 게임 배경 설명 추가
 * CSS 게임 추가
 * SQL 게임 추가
 * MongoDB 게임 추가
@@ -30,4 +32,6 @@ _하기 내용은 본 프로젝트의 최소 기능으로써 Demo Day 까지는 
 ## Nightmare
 
 ### Features
+* 관리자 페이지
+* 동시 접속자수 표시
 * 내 결과 내보내기 (자랑하기)
