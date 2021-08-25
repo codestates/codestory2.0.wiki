@@ -9,6 +9,6 @@
 
 ### Server Workflow
 
-![Server](https://user-images.githubusercontent.com/81741466/128591311-c6276ed6-9f4a-4803-978d-099f79aeb969.png)
+![Server](https://user-images.githubusercontent.com/81741466/130774788-dedb25f3-ce90-4fc5-961c-73df89d639a8.png)
 <br>
 
