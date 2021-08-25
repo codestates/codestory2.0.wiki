@@ -168,64 +168,12 @@ status 500 Server Error
 ---
 <br />
 
-## Delete : Unregister
-
-### Endpoint
-
-```markdown
-/api/user
-```
-<br />
-
-### Request
-
-Headers
-
-```json
-{ 
-  "AccessToken": "asdfkjivkdj1213ljf"
-}
-```
-<br />
-
-### Response
-
-status 200 OK 
-
-```json
-{  
-  "message": "ok"  
-}
-```
-
-status 400 Bad Request
-
-```json
-{  
-  "message": "InvalidToken" 
-}
-```
-
-ststus 500 Server Error
-
-```json
-{  
-  "message": "Sorry Can't process your request"  
-}
-```
-<br />
-
----
-<br />
-
-<br />
-
 ## post : Image_upload 
 
 ### Endpoint
 
 ```markdown
-/api/image
+/api/imageupload
 ```
 <br />
 
@@ -253,7 +201,7 @@ Body
 status 200 OK 
  
 ```
-  pictureurl (string)				
+  pictureUrl (string)				
 
 ```
 
@@ -301,8 +249,9 @@ status 200 OK
 ```json
 {  
   "username" : "kimcoding",
-    "photourl" : "http://sajfks.com",
+    "photoUrl" : "http://sajfks.com",
     "coin" : 1000,
+    "score" : 1000,
     "intro" : "잘 부탁드립니다.",
     "ranking" : 1,
     "follower" : 3,
@@ -353,7 +302,9 @@ body
 
 ```json
 { 
-  "word" :  "안녕하세요 잘 부탁드립니다."
+  "data" : {
+    "type" : "word"
+    "word" : "안녕하세요 잘 부탁드립니다."
 }
 ```
 <br />
