@@ -21,7 +21,7 @@ Body parameter
 
 ```json
 { 
-  "username": "kimcoding",
+  "userId": "kimcoding",
   "password": "1234",		
 }
 ```
@@ -57,8 +57,7 @@ ststus 500 Server Error
 ---
 <br />
 
-
-## Post : Sign in
+## Post: Sign in
 
 ### Endpoint
 
