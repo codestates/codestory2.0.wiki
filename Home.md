@@ -2,13 +2,7 @@
 
 ## Intro
 
-<br/>
-<br/>
-
 ![](https://raw.githubusercontent.com/seoyong-lee/images/main/banner.png)
-
-<br/>
-<br/>
 
 ## About
 
@@ -29,6 +23,10 @@ CodeStory입니다 :)
 <br/>
 
 ## UI
+
+![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2.0_UI.png)
+
+<br/>
 
 ![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2.0_UI.png)
 
