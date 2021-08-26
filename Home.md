@@ -1,12 +1,20 @@
 # 프로젝트 소개:
 
 ## Intro
+
+<br/>
+<br/>
+
 ![](https://raw.githubusercontent.com/seoyong-lee/images/main/banner.png)
 
 <br/>
 <br/>
 
 ## About
+
+<br/>
+<br/>
+
 코딩을 공부하고 계신가요?
 
 혹시 코딩 공부를 더 재미있게 하고 싶진 않으신가요?
