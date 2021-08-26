@@ -22,6 +22,4 @@ CodeStory입니다 :)
 
 ![](https://raw.githubusercontent.com/seoyong-lee/images/main/stack2.png)
 
-## Link
-
-[codestory](https://ac.codestory.academy/)
+## [ac.codestory.academy](https://ac.codestory.academy/)
