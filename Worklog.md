@@ -61,22 +61,24 @@
 
 >
 <br>
+
 <details>
 <summary>이서용 Position : Front-end</summary>
 <div markdown="1">
 
 - [seoyong-lee](https://github.com/seoyong-lee)<br>
 - Position: Front-End
-- Stack: React, WOW.js
+- Stack: React, Scss, GSAP, CSS Modules
 - Contributions
-  * react-router-dom 페이지 이동 구성
+  * React State와 Props를 이용한 페이지 이동 구현
   * flexbox를 이용한 CSS 레이아웃 구성
-  * WOW.js를 이용한 애니메이션 효과 구현
-  * 게임 및 게임스타트 컴포넌트 구성
-  * 네비게이션 바 구성
-  * 로딩 플레이스홀더 구현
-  * favicon 등 관련 이미지 제작
-  * 랜딩 페이지 좌표기반 이동 구현
+  * Scss를 이용한 반응형 레이아웃 구성
+  * GSAP을 이용한 랜딩페이지 페이드 인/아웃 효과 구현
+  * 네비게이션(drawer menu) 애니메이션 효과 구현
+  * NProgress를 이용한 로딩 인디케이터 구현
+  * Swiper를 이용한 슬라이더 랜딩페이지 구현
+  * React Transition Group을 이용한 페이지 이동 효과 구현
+  * favicon 및 로그인 슬라이더 등 관련 이미지 제작
 
 </div>
 </details>
