@@ -6,9 +6,6 @@
 
 ## About
 
-<br/>
-<br/>
-
 코딩을 공부하고 계신가요?
 
 혹시 코딩 공부를 더 재미있게 하고 싶진 않으신가요?
@@ -19,15 +16,9 @@
 
 CodeStory입니다 :)
 
-<br/>
-<br/>
-
 ## UI
 
 ![](https://github.com/seoyong-lee/images/blob/main/demo.gif?raw=true)
-
-<br/>
-
 ![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2.0_UI.png)
 
 ## Stack
