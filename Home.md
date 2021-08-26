@@ -3,6 +3,9 @@
 ## Intro
 ![](https://raw.githubusercontent.com/seoyong-lee/images/main/banner.png)
 
+<br/>
+<br/>
+
 ## About
 코딩을 공부하고 계신가요?
 
@@ -13,6 +16,9 @@
 "스토리로 배우는 코딩!”
 
 CodeStory입니다 :)
+
+<br/>
+<br/>
 
 ## UI
 
