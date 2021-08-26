@@ -68,7 +68,7 @@
 
 - [seoyong-lee](https://github.com/seoyong-lee)<br>
 - Position: Front-End
-- Stack: React, Scss, GSAP, CSS Modules
+- Stack: React, Scss, GSAP, CSS Modules, Google Analytics
 - Contributions
   * React State와 Props를 이용한 페이지 이동 구현
   * flexbox를 이용한 CSS 레이아웃 구성
@@ -79,7 +79,7 @@
   * Swiper를 이용한 슬라이더 랜딩페이지 구현
   * React Transition Group을 이용한 페이지 이동 효과 구현
   * favicon 및 로그인 슬라이더 등 관련 이미지 제작
-
+  * Google Analytics를 이용한 이벤트 설정 및 사용자 분석
 </div>
 </details>
 
