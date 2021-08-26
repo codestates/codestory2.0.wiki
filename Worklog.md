@@ -4,29 +4,46 @@
 
 >
 <details>
-<summary>강래준 Position : Back-end</summary>
+<summary>강래준 Position: Back-end</summary>
 <div markdown="1">
 
-- [ruleBased848](https://github.com/ruleBased848/)
+- [ruleBased848](https://github.com/ruleBased848/)<br>
 - Position: Back-End
-- Stack: HTML, CSS, JavaScript, Next.js, sequelize, mysql
+- Stack: HTML, CSS, JavaScript, node.js, sequelize, next.js, mysql, axios
 - Contributions
-  * 서버 배포 자동화
-  * EC2 instance 생성
-  * 로드 밸런서에 EC2 연결
-  * 코드빌드와 코드 파이프라인을 이용한 서버 배포 자동화
-
-- api 구현 (아래의 api는 김정빈님과 함께 기여하였음.)
-  * signin api
-  * follow api
-  * userinfo api
-  * answer api
-  * unregister api
-  * unfollow api
-  * following_list api
-  * ranking api
-  * word api
- - 게임 CLI 구성
+  * React.js로 구현되어 있던 이전 프로젝트를 Next.js로 마이그레이션하는 작업을 함.
+  * linux game 초기 제작
+    - 순수한 자바스크립트를 이용함.
+    - 게임 화면을 구성하기 위해 DOM API와 HTML CANVAS 엘리먼트를 이용함.
+    - CLI에서 자유도 높은 명령어를 사용할 수 있도록 하는 기반 로직을 작성함.
+    - mkdir, cd, rm 등의 리눅스 명령어가 작동하도록 함.
+    - CLI에서 내리는 명령들이 GUI에서 반영되도록 하는 기반 로직을 작성함.
+    - 리눅스 게임을 더욱 개발하는 도중에 나타난 버그들 중 일부를 해결함.
+  * CSS game 제작 (현재 제작이 완료되지 않은 상태)
+    - 순수한 자바스크립트를 이용함.
+    - 게임 화면을 구성하기 위해 DOM API와 HTML CANVAS 엘리먼트를 이용함.
+    - 게임 화면 내의 TEXTAREA 엘리먼트에 CSS를 작성하면 이것이 게임 화면 내의 DIV 엘리먼트에 적용되도록 함.
+    - 위 기능을 통해 DIV 엘리먼트의 크기, 모양, 위치를 실시간으로 바꿀 수 있고 이를 이용한 게임 컨텐츠를 만들었음.
+    - CSS 게임을 더욱 개발하는 도중에 나타난 버그들 중 일부를 해결함.
+  * Automata game 제작
+    - 순수한 자바스크립트를 이용함.
+    - 게임 화면을 구성하기 위해 DOM API와 HTML CANVAS 엘리먼트를 이용함.
+    - 간단한 동작만으로 오토마타를 생성, 변경, 제거할 수 있는 로직을 작성함.
+    - 유저가 오토마타 이론을 학습하는 데에 도움을 줄 수 있는 5개의 문항을 제작함.
+    - 문항을 자동으로 채점할 수 있는 로직을 작성함.
+    - 이서용님이 설계하신 레이아웃대로 게임의 스타일을 변경함.
+    - Automata 게임을 더욱 개발하는 도중에 나타난 버그를 해결함.
+  * 각종 게임에 대한 정보가 담긴 JavaScript 코드를 페이지에 불러오는 과정에서 발생하는 문제를 해결함.
+  * SEO를 위해 필요한 META 태그들을 작성함.
+  * 각종 API 작성 (이전 프로젝트에서 만든 것들이지만 현재 프로젝트에서 거의 그대로 사용하므로 여기에 포함시킴.)
+    - signin api
+    - follow api
+    - userinfo api
+    - unfollow api
+    - following_list api
+    - ranking api
+    - word api
+  * AWS amplify 배포 환경에서 sequelize가 작동하지 않는 문제를 해결함.
 </div>
 </details>
 
