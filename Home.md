@@ -3,6 +3,8 @@
 ## Intro
 ![](https://raw.githubusercontent.com/seoyong-lee/images/main/banner.png)
 
+[codestory 링크](https://ac.codestory.academy/)
+
 ## About
 코딩을 공부하고 계신가요?
 
