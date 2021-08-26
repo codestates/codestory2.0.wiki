@@ -24,7 +24,7 @@ CodeStory입니다 :)
 
 ## UI
 
-![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2.0_UI.png)
+![](https://github.com/seoyong-lee/images/blob/main/demo.gif)
 
 <br/>
 
