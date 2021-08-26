@@ -38,22 +38,37 @@
 
 - [candyroom136](https://github.com/Candyroom136/)<br>
 - Position: Back-End
-- Stack: node.js, mysql, sequelize, express
+- Stack: node.js, aws-amplify, sequelize, next.js, mysql, javascript, multer, aws-sdk
 - Contributions
-  * RDS 데이터베이스 설정 및 연결
-  * 로그아웃 기능 : 로그아웃 API구성
-  * 로그인 및 인증 기능 : JWT TOKEN 함수 구성, OAUTH 함수구성
-  * 유저 정보 업데이트 기능 : coin_update API 구성,Image API구성
-
-- 아래의 기능은 강래준님과 함께 기여하였음.
-  * 회원가입 기능 : signin api
-  * 팔로우 기능 : follow api
-  * 언팔로우 기능 : unfollow api
-  * 팔로우 리스트 제공 기능 : following_list api
-  * 랭킹 리스트 제공 기능 : ranking api
-  * 유저정보 제공 기능 : userinfo api
-  * 유저 나의 한마디 업데이트 기능 : word api
-  * 게임 답안 유효성 검사 및 게임 스크립트 제공 기능 
+  * 배포
+  * linux game 기능보완
+  	- js를 이용하여 linux 명령어 중 sudo, sudo rm, ls, ls -a, cp, mv, clear, tocuh, pwd 기능 구현
+  	- js를 이용하여 linux 게임 창 크기에 따른 게임 내부 반응형 구현
+  	- js를 이용하여 linux 게임 Checklist 구성 및 답안 체크 로직 구성
+  	- js를 이용하여 linux 게임 커맨드 창에 깜빡이는 커서 추가
+  	- linux게임에서 playagain버튼 누를시 js파일이 재실행 되도록 useEffect를 사용
+  * multer, aws-sdk를 이용한 유저 이미지 s3 업로드 기능 구성(codestory1.0과 같음)
+  * crypto와 sha512를 이용한 유저 비밀번호 암호화 기능 구성
+  * sequelize를 이용하여 rds 데이터베이스 연결
+  * aws-amplify, amplify-cli를 이용한 next.js 배포
+  	- amplify-cli configure
+  	- aws-amplify사이트에서 배포환경설정 (환경변수 및 amplify-cli, next.js 버전설정)
+  	- 웹사이트 도메인 설정
+  	- 
+  * 게임파일을 getStaticProps와 fs를 이용해 build과정에서 정적파일에 삽입하도록 하여 속도 향상
+  * jsonWebToken과 google oauth를 이용하여 JWT TOEKN, OAUTH함수 기능 구성(codestory1.0과 같음)
+  	- jwt생성함수, jwt를 클라이언트에 보내는 함수, jwt가 유효한지 검사하는 함수 구성
+  	- google인증기관에서 accessToken을 받아오는 함수, googleToken을 이용하여 사용자정보를 받아오는 함수 구성
+  * 유저 정보 업데이트 api(user/patch, imageupload/patch) 구성 및 리팩토링(codestory1.0에서 기능보완)
+  	- user/patch에서 나의 한마디와 점수 업데이트를 동시에 하도록 구성
+  	- imageupload api리팩토링
+  * 랭킹 리스트 제공기능 api(ranking/get) 기능 보완
+  	- 랭킹리스트를 로그인하지 않아도 볼 수 있도록 기능 보완
+  * oauth사용자가 다음 기능 사용시 api반응 구성
+  	- 팔로우 기능 (팔로우하지 못하도록 구성)
+  	- 팔로잉리스트 제공 기능 (dummy 팔로잉리스트를 받도록 구성)
+  	- 유저정보 제공 기능 (google사용자 정보를 받도록 구성)
+  	- 프로필 사진 업데이트 기능 (사진 정보를 바꿀시 dummy 사진 정보를 받도록 구성)
 
 </div>
 </details>
