@@ -23,7 +23,7 @@ CodeStory입니다 :)
 
 ## Stack
 
-![](https://raw.githubusercontent.com/seoyong-lee/images/main/stack2.png)
+![](https://raw.githubusercontent.com/seoyong-lee/images/main/stack3.png)
 
 ## [ac.codestory.academy](https://ac.codestory.academy/)
 <a href="https://ac.codestory.academy/">![](https://raw.githubusercontent.com/seoyong-lee/images/main/banner2.png)</a>
