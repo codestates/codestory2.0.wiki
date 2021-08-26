@@ -1,7 +1,8 @@
 # 프로젝트 소개:
 
-## LOGO
-![](https://raw.githubusercontent.com/seoyong-lee/images/main/logo-w.png)
+## Intro
+![](https://raw.githubusercontent.com/seoyong-lee/images/main/banner.png)
+![](https://raw.githubusercontent.com/seoyong-lee/images/main/codestory2.0_UI.png)
 
 ## About
 코딩을 공부하고 계신가요?
