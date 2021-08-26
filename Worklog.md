@@ -72,7 +72,7 @@
   	- aws-amplify사이트에서 배포환경설정 (환경변수 및 amplify-cli, next.js 버전설정)
   	- 웹사이트 도메인 설정
   	- 
-  * 게임파일을 getStaticProps와 fs를 이용해 build과정에서 정적파일에 삽입하도록 하여 속도 향상
+  * 게임파일을 getStaticProps와 fs를 이용해 build과정에서 정적파일에 삽입하도록 하여 로딩 속도 향상
   * jsonWebToken과 google oauth를 이용하여 JWT TOEKN, OAUTH함수 기능 구성(codestory1.0과 같음)
   	- jwt생성함수, jwt를 클라이언트에 보내는 함수, jwt가 유효한지 검사하는 함수 구성
   	- google인증기관에서 accessToken을 받아오는 함수, googleToken을 이용하여 사용자정보를 받아오는 함수 구성
