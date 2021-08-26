@@ -89,15 +89,16 @@
 
 - [satoshi25](https://github.com/satoshi25)<br>
 - Position: Front-End
-- Stack: React, AWS S3, AWS CloudFront
+- Stack: React, SCSS, HTML, JavaScript, Swiper
 - Contributions
-  * Ranking component 구성
-  * Profile component에서 FollowingList 연결 
-  * FollowingList component 구성
-  * Coin에 따른 Ranking 구성
-  * S3 배포 자동화 
-  * 로그인, 회원가입 시 경고 메세지 구성
-  * Wiki API document page 구성
+  * 네비게이션 메뉴 외형과, CSS 구성
+  * Footer 외형과 CSS 구성
+  * HTML의 canvas 엘리먼트 안의 Linux Game을 DOM API를 이용해서 CSS 구성
+  * Scss 를 이용해 LinuxGame 의 CheckList CSS와 반응형 구성
+  * 게임에 있는 How to play 외형과 이벤트를 구성하고 Swiper를 이용해서 여러 Tips를 볼 수있게 구성
+  * Scss를 이용해 LinuxGame의 반응형 구성
+  * React Hooks의 useEffect를 이용해 Login, Mypage, Ranking 정보를 axios로 서버에 연결
+  * 게임 완료 페이지 외형, CSS 구성과 클릭 이벤트 로직 구성
 
 </div>
 </details>
