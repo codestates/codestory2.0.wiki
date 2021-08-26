@@ -2,7 +2,7 @@
 
 ## Intro
 
-![](https://raw.githubusercontent.com/seoyong-lee/images/main/banner2.png)
+![](https://raw.githubusercontent.com/seoyong-lee/images/main/banner_typo.png)
 
 ## About
 
