@@ -57,7 +57,6 @@
 - Position: Back-End
 - Stack: node.js, aws-amplify, sequelize, next.js, mysql, javascript, multer, aws-sdk
 - Contributions
-  * 배포
   * linux game 기능보완
   	- js를 이용하여 linux 명령어 중 sudo, sudo rm, ls, ls -a, cp, mv, clear, tocuh, pwd 기능 구현
   	- js를 이용하여 linux 게임 창 크기에 따른 게임 내부 반응형 구현
@@ -71,7 +70,6 @@
   	- amplify-cli configure
   	- aws-amplify사이트에서 배포환경설정 (환경변수 및 amplify-cli, next.js 버전설정)
   	- 웹사이트 도메인 설정
-  	- 
   * 게임파일을 getStaticProps와 fs를 이용해 build과정에서 정적파일에 삽입하도록 하여 로딩 속도 향상
   * jsonWebToken과 google oauth를 이용하여 JWT TOEKN, OAUTH함수 기능 구성(codestory1.0과 같음)
   	- jwt생성함수, jwt를 클라이언트에 보내는 함수, jwt가 유효한지 검사하는 함수 구성
@@ -86,7 +84,6 @@
   	- 팔로잉리스트 제공 기능 (dummy 팔로잉리스트를 받도록 구성)
   	- 유저정보 제공 기능 (google사용자 정보를 받도록 구성)
   	- 프로필 사진 업데이트 기능 (사진 정보를 바꿀시 dummy 사진 정보를 받도록 구성)
-
 </div>
 </details>
 
