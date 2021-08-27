@@ -129,7 +129,7 @@
   * Footer 외형과 CSS 구성
   * HTML의 canvas 엘리먼트 안의 Linux Game을 DOM API를 이용해서 CSS 구성
   * Scss 를 이용해 LinuxGame 의 CheckList CSS와 반응형 구성
-  * 게임에 있는 Play Tips 외형과 이벤트를 구성하 
+  * 게임에 있는 Play Tips 외형과 이벤트를 구성
   * Play Tips 안에 Swiper를 이용해서 여러 Tips를 볼 수있게 구성
   * Scss를 이용해 LinuxGame의 반응형 구성
   * React Hooks의 useEffect를 이용해 
