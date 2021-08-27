@@ -85,7 +85,8 @@ status 200 OK
 ```json
 {
    "headers": {
-      "accessToken": "adfoekjaodfj1213"
+      "accessToken": "InvalidToken"
+      "loginState": true
    },
    "data": {
       "message": "ok"
@@ -140,6 +141,7 @@ status 200 OK
 {
    "headers": {
       "accessToken": "InvalidToken"
+      "loginState": false
    },
    "data": {
       "message": "ok"
