@@ -8,7 +8,7 @@
 <div markdown="1">
 
 - [ruleBased848](https://github.com/ruleBased848/)<br>
-- Position: Back-End
+- Position: Full-Stack
 - Stack: HTML, CSS, JavaScript, node.js, sequelize, next.js, mysql, axios
 - Contributions
   * React.js로 구현되어 있던 이전 프로젝트를 Next.js로 마이그레이션하는 작업을 함.
@@ -119,7 +119,7 @@
 <div markdown="1">
 
 - [satoshi25](https://github.com/satoshi25)<br>
-- Position: Front-End
+- Position: Full-Stack
 - Stack: React, SCSS, HTML, JavaScript, Swiper
 - Contributions
   * 네비게이션 메뉴 외형과, CSS 구성
