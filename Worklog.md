@@ -4,7 +4,7 @@
 
 >
 <details>
-<summary>강래준 Position: Back-end</summary>
+<summary>강래준 Position: Full-Stack</summary>
 <div markdown="1">
 
 - [ruleBased848](https://github.com/ruleBased848/)<br>
@@ -115,7 +115,7 @@
 >
 <br>
 <details>
-<summary>조경일 Position : Front-end</summary>
+<summary>조경일 Position : Full-Stack</summary>
 <div markdown="1">
 
 - [satoshi25](https://github.com/satoshi25)<br>
